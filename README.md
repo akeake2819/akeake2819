@@ -11,3 +11,12 @@
 akeake2819/akeake2819 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
+- {Android Ad Manager}
+-Android:https://developers.google.com/admanager/mobile-ads-sdk/android/privacy
+- {apple ios ad Manager}
+-ios:https://developers.google.com/admanacers/mobile-ads-sdk/iOS/privacy
+- {AdMob Ad Managers}
+-MdMob:https://developers.google.com/admob/android/privacy
+- {iOS Ad Manager}
+-ios:https://developers.google.com/AdMob/iOS/privacy
+
